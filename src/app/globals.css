@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-brand-50: #eefbf6;
+  --color-brand-100: #d5f4e7;
+  --color-brand-500: #13a074;
+  --color-brand-600: #0b835f;
+  --color-brand-700: #0a6a4f;
+  --color-brand-900: #083d30;
+}
+
+body {
+  background: #f7f8f7;
+  color: #18211e;
+}
+
+::selection {
+  background: var(--color-brand-100);
+}
